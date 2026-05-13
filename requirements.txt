@@ -1,0 +1,24 @@
+manim
+
+# Force wheels so PyAV doesn't try to build against Homebrew FFmpeg --only-binary=av
+
+# PyAV new enough to work with modern FFmpeg APIs
+av>=12
+
+# (optional but common with PyAV)
+numpy>=1.24
+pydub
+audioop-lts
+
+# misc
+PyWavelets
+scikit-learn
+numba
+pillow
+opencv-python
+transformers
+torch
+pandas
+imagehash
+torchvision
+apng
